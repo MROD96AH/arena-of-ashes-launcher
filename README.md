@@ -2,7 +2,7 @@
 
 *In Fire we trust, in Ashes we believe*
 
-Ein Arena-Kampfspiel für Windows: 1v1, 2v2, 3v3 und ein Schlachtfeld für zehn gegen zehn. Frühe Testversion, spielbar gegen Bots.
+Ein Arena-Kampfspiel für Windows: 1v1, 2v2, 3v3 und ein Schlachtfeld für zehn gegen zehn. Frühe Testversion, spielbar gegen Bots und mit Freunden über das Internet.
 
 ## Installieren
 
@@ -22,6 +22,9 @@ Wer noch die ZIP von 0.12.0 hat: Launcher installieren, danach kann der alte Ord
 Neu hier? Auf der Startseite **Tutorial** wählen: elf kurze Lektionen, dann der erste Kampf.
 
 Sonst im Menü auf **PLAY**, Modus wählen, Bots für den Anfang auf **Easy** stellen, noch einmal **PLAY**. Ranked ist noch geschlossen.
+
+**Mit Freunden über das Internet:** im Menü **Play with friends**, dann **Go online** und einmal zustimmen. Einer öffnet eine Lobby und schickt den Code, die anderen geben ihn unter **Join with a code** ein. Alle brauchen dieselbe Version.
+Die Verbindung stellt Epic Online Services her. Was dabei übertragen wird, steht im Spiel im Datenschutzhinweis; andere Spieler sehen deine IP-Adresse nicht.
 
 | Taste | |
 |---|---|
