@@ -1,5 +1,7 @@
 # Arena of Ashes
 
+*In Fire we trust, in Ashes we believe*
+
 Ein Arena-Kampfspiel für Windows: 1v1, 2v2, 3v3 und ein Schlachtfeld für zehn gegen zehn. Frühe Testversion, spielbar gegen Bots.
 
 ## Installieren
@@ -17,22 +19,26 @@ Wer noch die ZIP von 0.12.0 hat: Launcher installieren, danach kann der alte Ord
 
 ## Spielen
 
-Im Menü auf **PLAY**, Modus wählen, Bots für den Anfang auf **Easy** stellen, noch einmal **PLAY**. Ranked ist noch geschlossen.
+Neu hier? Auf der Startseite **Tutorial** wählen: elf kurze Lektionen, dann der erste Kampf.
+
+Sonst im Menü auf **PLAY**, Modus wählen, Bots für den Anfang auf **Easy** stellen, noch einmal **PLAY**. Ranked ist noch geschlossen.
 
 | Taste | |
 |---|---|
 | W A S D, Leertaste | laufen, springen |
 | rechte Maus halten | Figur drehen |
 | linke Maus halten | Kamera drehen |
-| Tab oder anklicken | Ziel wählen |
+| Tab oder anklicken | Ziel wählen (Tab: wer vor dir im Bild ist) |
 | 1 bis 5, Q E R F C V X | Fähigkeiten |
 | linke Umschalttaste halten | Fähigkeit auf den, über dem die Maus steht |
 | T, G | Utilities |
+| linke Alt-Taste | Ansage ans Team |
 | H | Pferd |
 | N | Klasse, Talente, Runen |
 | O, M | Punktetafel und große Karte im Schlachtfeld |
 | Fahne anklicken, Z oder Y | Fahne einnehmen |
 | F7 | Anzeige anpassen |
+| Rücktaste | Übungsplatz: Abklingzeiten zurücksetzen |
 
 Alle Tasten lassen sich unter **Settings** ändern. Gebraucht wird Windows 10 oder 11 (64 Bit).
 
