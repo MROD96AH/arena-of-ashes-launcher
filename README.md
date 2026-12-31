@@ -36,6 +36,7 @@ Die Verbindung stellt Epic Online Services her. Was dabei übertragen wird, steh
 | rechte Maus kurz auf einen Gegner | angreifen (Auto-Angriff) |
 | Tab oder anklicken | Ziel wählen (Tab: wer vor dir im Bild ist) |
 | 1 bis 5, Q E R F C V X | Fähigkeiten |
+| linke Maus im Zielkreis | Falle des Ranger auf den Boden werfen |
 | linke Umschalttaste halten | Fähigkeit auf den, über dem die Maus steht |
 | T, G | Utilities |
 | linke Alt-Taste | Ansage ans Team |
